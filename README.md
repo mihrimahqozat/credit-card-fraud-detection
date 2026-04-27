@@ -17,6 +17,15 @@ Credit card fraud costs the global financial industry over $30 billion annually.
 
 ---
 
+## How to Run This Project
+1. Clone the repository
+2. Download `creditcard.csv` from [Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/data?select=creditcard.csv)
+3. Place `creditcard.csv` in the root project folder
+4. Install dependencies: `pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn`
+5. Open `fraud_detection.ipynb` in Jupyter or VS Code and run all cells
+
+---
+
 ## Tools & Libraries
 - Python 3.x
 - Pandas, NumPy
